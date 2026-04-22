@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <title>tip</title>
+    <style>
+        #number{
+            width:400px;
+            height:40px;
+        }
+        #select{
+            width: 100px;
+            height: 40px;
+        }
+    </style>
+        </head>
+  <body>
+     <input type="number"id="input">
+     
+        <button id="ten">10%</button>
+         <button id="twenty">20%</button>
+          <button id="fifty">50%</button>
+           <button id="seventy">70%</button>
+       
+
+     </select>
+     <p id="display"></p>
+     <script>
+
+    let input=document.getElementById("input").value;
+   
+      document.getElementById("ten").addEventListerner("click",
+      function(){
+      document.getElementById("display").innerHTML
+        = `${input*0.1}`
+      })
+        
+      
+
+
+
+
+
+
+
+
+
+     </script>
+        </body>
+          </html>
